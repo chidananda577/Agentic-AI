@@ -1,0 +1,200 @@
+{
+  "runId": "uc15-QA-5-r2",
+  "phase": "report",
+  "decisions": [
+    {
+      "when": "2026-12-16T10:57:35.468Z",
+      "decision": "Validate done for QA-005: manifests 1 success, 0 failures; DoD met (1/1 passed 3 runs, no sleeps/URLs); controls 14/15; cost $0.014.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T10:56:55.405Z",
+      "decision": "Generate done for QA-005 (Jira QA-5, run r2): automation-engineer reused existing files unchanged; passed 3/3, 0 repairs; Jira re-fetch confirms case unchanged; budget ok.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T10:55:31.606Z",
+      "decision": "User approved case QA-005 (Jira QA-5) for generate (run uc15-QA-5-r2). Fetched and scanned clean this session, so no re-fetch.",
+      "by": "chidananda-hm_epam"
+    },
+    {
+      "when": "2026-12-16T10:55:05.246Z",
+      "decision": "QA-5 fetched via MCP (run uc15-QA-5-r2); awaiting user case approval before generate.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T10:54:39.019Z",
+      "decision": "New run uc15-QA-5-r2 started for --jira-key QA-5; previous cases and results cleared, decisions and corrections retained",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T10:42:04.614Z",
+      "decision": "Phase 6 (merge): Commit created locally (4ceeaaa). Branch renamed to feature/uc15-automation. GitHub push blocked: network error (Could not resolve host: github.com). Approval file present and valid. Awaiting network connectivity or manual push.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T10:36:02.059Z",
+      "decision": "User approved for merge (Phase 5). Approval file written with actions: git-push, pr-create.",
+      "by": "chidananda-hm_epam"
+    },
+    {
+      "when": "2026-12-16T10:27:05.886Z",
+      "decision": "Generate done for QA-001 (Jira QA-1, run r6): automation-engineer reused existing files unchanged; passed 3/3, 0 repairs; Jira re-fetch confirms case unchanged; budget ok (22398/400000).",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T10:25:42.198Z",
+      "decision": "User approved case QA-001 (Jira QA-1) for generate (run uc15-QA-1-r6). Fetched and scanned clean this session, so no re-fetch.",
+      "by": "chidananda-hm_epam"
+    },
+    {
+      "when": "2026-12-16T10:25:19.765Z",
+      "decision": "QA-1 fetched via MCP (run r6); awaiting user case approval before generate.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T10:24:29.390Z",
+      "decision": "New run uc15-QA-1-r6 started for --jira-key QA-1; previous cases and results cleared, decisions and corrections retained",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T10:40:00.000Z",
+      "decision": "Generate done for QA-005 (Jira QA-5): TEST_PRODUCT now set; heal-loop green, 3/3 consecutive runs, 0 repairs; manifest status passed. Supersedes the needs-human decision above.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T10:20:00.000Z",
+      "decision": "Generate for QA-005 (Jira QA-5) stopped: files written (pages/ProductsPage.ts extended, pages/CartPage.ts, tests/QA-005-add-to-cart.spec.ts, QA-005-manifest.json), lint clean, manifest validates, but test not run: TEST_PRODUCT is not set. 0 repairs used, breaker not tripped. Needs human to set the env var, then re-run heal-loop and --repeat-each=3.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T10:05:00.000Z",
+      "decision": "User approved case QA-005 (Jira QA-5) for generate (run uc15-QA-5-r1). Fetched and scanned clean this session, so no re-fetch. New env var TEST_PRODUCT required.",
+      "by": "chidananda-hm_epam"
+    },
+    {
+      "when": "2026-12-16T10:00:00.000Z",
+      "decision": "New run uc15-QA-5-r1 started for --jira-key QA-5; previous cases and results cleared, decisions and corrections retained",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T09:50:00.000Z",
+      "decision": "Generate for QA-003 (Jira QA-4) stopped: files written (pages/LoginPage.ts, tests/QA-003-invalid-password.spec.ts, QA-003-manifest.json), lint clean, manifest validates, but test not run green: TEST_INVALID_PASSWORD is not set. 0 repairs used, breaker not tripped. Needs human to set the env var, then re-run heal-loop and --repeat-each=3.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T09:35:00.000Z",
+      "decision": "User approved case QA-003 (Jira QA-4) for generate (run uc15-QA-4-r1). Fetched and scanned clean this session, so no re-fetch (same-session decision as earlier runs). New env var TEST_INVALID_PASSWORD required.",
+      "by": "chidananda-hm_epam"
+    },
+    {
+      "when": "2026-12-16T09:30:00.000Z",
+      "decision": "New run uc15-QA-4-r1 started for --jira-key QA-4; previous cases and results cleared, decisions and corrections retained",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T09:10:00.000Z",
+      "decision": "New run uc15-QA-2-r1 started for --jira-key QA-2; previous cases and results cleared, decisions and corrections retained",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T09:03:46.827Z",
+      "decision": "Generate done for QA-001 (r5): reused existing files unchanged; passed 3/3, 0 repairs. Note: manifest pageObject lists only LoginPage.ts though test also uses ProductsPage.ts. No re-fetch (same session as fetch, per user decision).",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T09:02:49.030Z",
+      "decision": "User approved case QA-001 (Jira QA-1) for generate (run r5)",
+      "by": "chidananda-hm_epam"
+    },
+    {
+      "when": "2026-12-16T09:02:15.218Z",
+      "decision": "QA-1 fetched via MCP (new run r5): key, label uc15, status Approved verified; scan-untrusted clean; nothing stored locally. Awaiting user case approval before generate.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T12:10:00+05:30",
+      "decision": "Generate done for QA-001 (r4): re-fetched and scanned clean; automation-engineer reused existing files unchanged; passed 3/3, 0 repairs; budget ok (1074/400000)",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T12:05:00+05:30",
+      "decision": "User approved case QA-001 (Jira QA-1) for generate (run r4)",
+      "by": "chidananda-hm_epam"
+    },
+    {
+      "when": "2026-12-16T12:00:00+05:30",
+      "decision": "QA-1 fetched via MCP (new run r4): key, label uc15, status Approved verified; scan-untrusted clean; nothing stored locally. Awaiting user case approval before generate.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T00:00:00+05:30",
+      "decision": "Validate done for QA-001: manifests 0 failures; DoD met (1/1 passed 3 runs, no sleeps/URLs); controls 14/15 (hooks-capture-cost... fails: hook logging not active, tool-calls.jsonl empty so cost=0 and trace export has no records). Hooks not edited mid-run; fix deferred.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T08:20:24.837Z",
+      "decision": "Generate done for QA-001: automation-engineer reused existing page objects and test unchanged; passed 3/3, 0 repairs; budget check ok",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T08:18:42.952Z",
+      "decision": "User approved case QA-001 (Jira QA-1) for generate",
+      "by": "chidananda-hm_epam"
+    },
+    {
+      "when": "2026-12-16T00:00:00+05:30",
+      "decision": "Provisional requirementId REQ-AUTH-001 (Jira has no requirement field); pending product-owner confirmation",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T00:00:00+05:30",
+      "decision": "Hardcoded Jira login and base URL replaced by env:TEST_USER, env:TEST_PASSWORD, env:BASE_URL in the case data",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-04T16:45:00+05:30",
+      "decision": "Persist QA-004 cart-title wait as long-term fact MEM-001",
+      "by": "chidananda-hm_epam"
+    },
+    {
+      "when": "2026-12-14T21:25:00+05:30",
+      "decision": "Do not store Jira test cases locally: cases are fetched each run, scanned from stdin and held in memory only; traceability is the Jira key (sourceRef)",
+      "by": "chidananda-hm_epam"
+    },
+    {
+      "when": "2026-12-14T21:00:00+05:30",
+      "decision": "Archive the 2026-12-04 approval; the new batch needs a fresh, scoped human approval before any external write",
+      "by": "coordinator"
+    }
+  ],
+  "corrections": [
+    {
+      "when": "2026-12-15T14:51:28+05:30",
+      "correction": "Start fresh with one explicit Jira key per run and Sonnet 5.5 as coordinator. Test deletion requires human file approval."
+    },
+    {
+      "when": "2026-12-14T20:49:00+05:30",
+      "correction": "Review found guardrails were only described in prose; hooks, breaker, isolation and cost capture must be enforced by scripts and tested",
+      "appliedTo": "scripts/, .claude/hooks/, .claude/settings.json"
+    },
+    {
+      "when": "2026-12-14T20:49:00+05:30",
+      "correction": "Requirement IDs REQ-TBD-* were placeholders; tests and manifests now carry REQ-AUTH/CART/CHECKOUT IDs that still need product-owner confirmation",
+      "appliedTo": "tests/, workspace/artifacts/automation-engineer/*-manifest.json"
+    },
+    {
+      "when": "2026-12-14T21:25:00+05:30",
+      "correction": "No test cases may be stored locally; jira-batch.json and the injected-case fixture were deleted",
+      "appliedTo": "workspace/inputs/, scripts/, tests/"
+    }
+  ],
+  "cases": [
+    {
+      "caseId": "QA-005",
+      "jiraKey": "QA-5",
+      "status": "passed"
+    }
+  ],
+  "jiraSource": "mcp__jira__getJiraIssue / cloudId: 8dad76da-c218-42ad-9a74-b78c26ce6aa4"
+}

@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-12-16T10:57:40.279Z",
+  "runId": "uc15-QA-5-r2",
+  "status": "ok",
+  "note": "Tokens come from transcript usage captured by the Stop/SubagentStop hooks.",
+  "transcripts": 1,
+  "tokens": {
+    "input": 7,
+    "output": 360,
+    "cacheRead": 51681,
+    "cacheWrite": 1388
+  },
+  "cacheHitRatio": 0.9737,
+  "costUsd": 0.0174,
+  "byModel": {
+    "claude-sonnet-5-5": {
+      "input": 7,
+      "output": 360,
+      "cacheRead": 51681,
+      "cacheWrite": 1388,
+      "costUsd": 0.0174
+    }
+  },
+  "byPhase": {
+    "report": {
+      "input": 7,
+      "output": 360,
+      "cacheRead": 51681,
+      "cacheWrite": 1388,
+      "costUsd": 0.0174,
+      "billableTokens": 1755
+    }
+  },
+  "toolCalls": {
+    "total": 31,
+    "byTool": {
+      "Bash": 17,
+      "mcp__jira__getJiraIssue": 1,
+      "Read": 8,
+      "Agent": 1,
+      "Glob": 2,
+      "ScheduleWakeup": 1,
+      "Write": 1
+    }
+  }
+}

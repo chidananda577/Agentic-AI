@@ -1,0 +1,10 @@
+{
+  "approvedBy": "chidananda-hm_epam",
+  "what": "Merge QA-005 add-to-cart test (run uc15-QA-5-r2)",
+  "when": "2026-12-16T10:57:59.900Z",
+  "actions": [
+    "git-push",
+    "pr-create"
+  ],
+  "approvalMaxAgeHours": 24
+}
