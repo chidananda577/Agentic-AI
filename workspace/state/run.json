@@ -1,7 +1,42 @@
 {
-  "runId": "uc15-QA-5-r2",
-  "phase": "report",
+  "runId": "uc15-QA-5-r3",
+  "phase": "merge",
   "decisions": [
+    {
+      "when": "2026-12-16T11:21:00.000Z",
+      "decision": "User approved for merge (Phase 5). Proceeding to Phase 6: stage QA-005 files, commit, push, and open PR.",
+      "by": "chidananda-hm_epam"
+    },
+    {
+      "when": "2026-12-16T11:20:35.000Z",
+      "decision": "Validate done for QA-005: manifests 1 success, 0 failures; DoD met (1/1 passed 3 runs, no sleeps/URLs); controls 14/15; cost $0.0119. Approval from prior QA-001 run is still valid.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T11:12:00.000Z",
+      "decision": "Generate done for QA-005 (Jira QA-5, run r3): automation-engineer reused existing files unchanged; passed 3/3, 0 repairs; Jira re-fetch confirms case unchanged; budget ok.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T11:10:30.000Z",
+      "decision": "User approved case QA-005 (Jira QA-5) for generate (run uc15-QA-5-r3). Fetched and scanned clean this session, so no re-fetch.",
+      "by": "chidananda-hm_epam"
+    },
+    {
+      "when": "2026-12-16T11:10:00.000Z",
+      "decision": "New run uc15-QA-5-r3 started for --jira-key QA-5; previous cases, results and approval cleared, decisions and corrections retained. QA-5 fetched via MCP and scanned clean; awaiting user case approval before generate.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T10:59:38.839Z",
+      "decision": "Retry Phase 6 (merge): Commit 0cb62d1 is local. GitHub push blocked: network error (Could not resolve host: github.com). Approval file present and valid. Awaiting network connectivity or manual push.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T10:58:43.724Z",
+      "decision": "Phase 6 (merge): Commit created locally (0cb62d1). Approval file present and valid. GitHub PR creation blocked: network error (EAI_AGAIN api.githubcopilot.com). Awaiting network connectivity.",
+      "by": "coordinator"
+    },
     {
       "when": "2026-12-16T10:57:35.468Z",
       "decision": "Validate done for QA-005: manifests 1 success, 0 failures; DoD met (1/1 passed 3 runs, no sleeps/URLs); controls 14/15; cost $0.014.",
@@ -193,7 +228,7 @@
     {
       "caseId": "QA-005",
       "jiraKey": "QA-5",
-      "status": "passed"
+      "status": "pending"
     }
   ],
   "jiraSource": "mcp__jira__getJiraIssue / cloudId: 8dad76da-c218-42ad-9a74-b78c26ce6aa4"

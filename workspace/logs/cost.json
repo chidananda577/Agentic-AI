@@ -1,46 +1,45 @@
 {
-  "timestamp": "2026-12-16T10:57:40.279Z",
-  "runId": "uc15-QA-5-r2",
+  "timestamp": "2026-12-16T11:21:07.991Z",
+  "runId": "uc15-QA-5-r3",
   "status": "ok",
   "note": "Tokens come from transcript usage captured by the Stop/SubagentStop hooks.",
   "transcripts": 1,
   "tokens": {
-    "input": 7,
-    "output": 360,
-    "cacheRead": 51681,
-    "cacheWrite": 1388
+    "input": 5,
+    "output": 430,
+    "cacheRead": 47539,
+    "cacheWrite": 634
   },
-  "cacheHitRatio": 0.9737,
-  "costUsd": 0.0174,
+  "cacheHitRatio": 0.9867,
+  "costUsd": 0.0154,
   "byModel": {
     "claude-sonnet-5-5": {
-      "input": 7,
-      "output": 360,
-      "cacheRead": 51681,
-      "cacheWrite": 1388,
-      "costUsd": 0.0174
+      "input": 5,
+      "output": 430,
+      "cacheRead": 47539,
+      "cacheWrite": 634,
+      "costUsd": 0.0154
     }
   },
   "byPhase": {
-    "report": {
-      "input": 7,
-      "output": 360,
-      "cacheRead": 51681,
-      "cacheWrite": 1388,
-      "costUsd": 0.0174,
-      "billableTokens": 1755
+    "validate": {
+      "input": 5,
+      "output": 430,
+      "cacheRead": 47539,
+      "cacheWrite": 634,
+      "costUsd": 0.0154,
+      "billableTokens": 1069
     }
   },
   "toolCalls": {
-    "total": 31,
+    "total": 25,
     "byTool": {
-      "Bash": 17,
-      "mcp__jira__getJiraIssue": 1,
-      "Read": 8,
+      "Edit": 6,
       "Agent": 1,
       "Glob": 2,
-      "ScheduleWakeup": 1,
-      "Write": 1
+      "Read": 4,
+      "Bash": 10,
+      "Write": 2
     }
   }
 }
