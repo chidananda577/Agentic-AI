@@ -1,0 +1,16 @@
+{
+  "caseId": "QA-005",
+  "requirementId": "REQ-CART-001",
+  "sourceRef": "Jira QA-5",
+  "pageObject": "pages/ProductsPage.ts",
+  "testFile": "tests/QA-005-add-to-cart.spec.ts",
+  "status": "passed",
+  "attempts": 2,
+  "repairs": 0,
+  "runResults": [
+    { "runNumber": 1, "passed": true },
+    { "runNumber": 2, "passed": true },
+    { "runNumber": 3, "passed": true }
+  ],
+  "notes": "First attempt failed on unset TEST_PRODUCT (environment); after it was set, heal-loop green with no repairs and 3/3 repeat runs passed. Also added pages/CartPage.ts."
+}
