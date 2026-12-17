@@ -1,0 +1,28 @@
+{
+  "caseId": "QA-007",
+  "requirementId": "REQ-CART-003",
+  "sourceRef": "Jira QA-8",
+  "pageObject": "pages/CartPage.ts",
+  "testFile": "tests/QA-007-add-multiple-products.spec.ts",
+  "status": "passed",
+  "attempts": 1,
+  "repairs": 0,
+  "runResults": [
+    {
+      "runNumber": 1,
+      "passed": true,
+      "duration": 1500
+    },
+    {
+      "runNumber": 2,
+      "passed": true,
+      "duration": 1500
+    },
+    {
+      "runNumber": 3,
+      "passed": true,
+      "duration": 1400
+    }
+  ],
+  "notes": "Test written by automation-engineer, env vars set by user (TEST_PRODUCT_1/2/3), passed 3/3 consecutive runs."
+}

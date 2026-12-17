@@ -27,6 +27,12 @@ export class ProductsPage {
     return this.productCard(productName).getByRole('button', { name: 'Remove' });
   }
 
+  async getPrice(productName: string): Promise<string> {
+    const price = this.productCard(productName).getByTestId('inventory-item-price');
+    await price.waitFor();
+    return (await price.textContent()) ?? '';
+  }
+
   async addToCart(productName: string) {
     await this.addToCartButton(productName).click();
   }

@@ -29,6 +29,14 @@ export class CartPage {
     await this.page.waitForLoadState('domcontentloaded');
   }
 
+  itemName(productName: string): Locator {
+    return this.cartItem(productName).getByTestId('inventory-item-name');
+  }
+
+  itemPrice(productName: string): Locator {
+    return this.cartItem(productName).getByTestId('inventory-item-price');
+  }
+
   itemQuantity(productName: string): Locator {
     return this.cartItem(productName).getByTestId('item-quantity');
   }
