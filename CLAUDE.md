@@ -69,10 +69,10 @@ Full logs, traces, and screenshots go to `workspace/artifacts/`.
 Coordinator receives: file paths + 5-line summary.
 
 ### 12. Context management
-- **One session per phase** (fetch, generate, validate, report, approval, merge). Use `/compact` when a phase runs long; never restart a phase from raw history.
+- **One session per phase** (phases 1–6: fetch → generate → validate → report → approval → merge). Phase 0 (load state) runs at the start of every session. Use `/compact` when a phase runs long; never restart a phase from raw history.
 - **Short-term:** `state/run.json` holds phase, case queue, decisions and user corrections. Re-read at the start of every phase; append every user correction immediately.
 - **Long-term:** `state/memory.json` holds environment facts (flaky tests, locator hints) approved by QA lead. Loaded by the `run-memory` skill (`node scripts/load-memory.js`).
-- **Summary:** `state/summary.md` is rewritten at each phase end (40 lines max) for the next session.
+- **Summary:** `state/summary.md` is rewritten at each phase end (40 lines max) for the next session. **Console output:** Print a phase summary to console at the end of every phase (phases 1–6) with case name, status, key metrics, and next step.
 
 ### 13. Jira integration (MCP)
 - Fetch one approved story via `getJiraIssue` using `--jira-key`. Never search for a batch. Do not paste requirements into prompts.
