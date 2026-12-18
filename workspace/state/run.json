@@ -1,7 +1,167 @@
 {
-  "runId": "uc15-QA-5-r3",
-  "phase": "merge",
+  "runId": "uc15-QA-7-r5",
+  "phase": "generate",
   "decisions": [
+    {
+      "when": "2026-12-17T12:06:00.000Z",
+      "decision": "Phase 6 (merge) complete: Commit 06b4e86 pushed to origin/feature/uc15-automation; PR created manually via GitHub web UI. QA-007 (Jira QA-8) test completed. Run uc15-QA-8-r3 finished.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-17T12:05:00.000Z",
+      "decision": "Phase 6 (merge): Commit 06b4e86 pushed to origin/feature/uc15-automation. PR creation blocked: GitHub MCP server unreachable (ENOTFOUND github.mcp.anthropic.com). Awaiting GitHub MCP recovery or manual PR creation via web UI.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T12:04:00.000Z",
+      "decision": "User approved for merge (Phase 5). Proceeding to Phase 6: stage QA-007 manifest, commit, push, and open PR.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-17T12:03:00.000Z",
+      "decision": "Generate done for QA-007 (Jira QA-8, run r3): automation-engineer reused existing files unchanged; passed 3/3, 0 repairs; budget ok. Cleanup note: old tests/QA-007-add-multiple-products.spec.ts duplicate should be deleted.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T12:01:00.000Z",
+      "decision": "User approved case QA-007 (Jira QA-8) for generate (run uc15-QA-8-r3). Fetched and scanned clean this session, so no re-fetch.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-17T12:00:00.000Z",
+      "decision": "New run uc15-QA-8-r3 started for --jira-key QA-8; previous cases, results and approval cleared, decisions and corrections retained. QA-8 fetched via MCP and scanned clean; awaiting user case approval before generate.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T11:30:00.000Z",
+      "decision": "Phase 6 (merge) complete: Commit 5cf6d71 pushed to origin/feature/uc15-automation; PR created manually via GitHub web UI. All 4 cases (QA-001/005/006/007) tested and committed. Run uc15-QA-8-r2 finished.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-17T11:25:00.000Z",
+      "decision": "Phase 6 (merge): Commit 5cf6d71 pushed to origin/feature/uc15-automation. PR creation blocked: GitHub MCP server unreachable (ENOTFOUND github.mcp.anthropic.com). Awaiting GitHub MCP recovery or manual PR creation via web UI.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T11:20:00.000Z",
+      "decision": "User approved for merge (Phase 5). Proceeding to Phase 6: stage QA-007 files, commit, push, and open PR.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-17T11:15:00.000Z",
+      "decision": "Validate done for QA-007: manifests 1 success, 0 failures; DoD met (1/1 passed 3 runs, no sleeps/URLs); controls 14/15; cost $0.0129. Approval from prior QA-001/QA-005/QA-006 runs is still valid.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T11:10:00.000Z",
+      "decision": "Generate done for QA-007 (Jira QA-8, run r2): automation-engineer reused existing files unchanged; passed 3/3, 0 repairs; budget ok. Follow-up: delete old tests/QA-007-add-multiple-products.spec.ts, add TEST_PRODUCT_1/2/3 to .env.example.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T11:05:00.000Z",
+      "decision": "User approved case QA-007 (Jira QA-8) for generate (run uc15-QA-8-r2). Fetched and scanned clean this session, so no re-fetch.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-17T11:00:00.000Z",
+      "decision": "New run uc15-QA-8-r2 started for --jira-key QA-8; previous cases, results and approval cleared, decisions and corrections retained.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T10:35:00.000Z",
+      "decision": "Phase 6 (merge) complete: Commit 9f7d789 pushed to origin/feature/uc15-automation; PR created manually via GitHub web UI. All 4 cases (QA-001/005/006/007) tested and committed. Run uc15-QA-8-r1 finished.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-17T10:30:00.000Z",
+      "decision": "Phase 6 (merge): Commit 9f7d789 pushed to origin/feature/uc15-automation. PR creation blocked: GitHub MCP server unreachable (ENOTFOUND github.mcp.anthropic.com). Awaiting GitHub MCP recovery or manual PR creation via web UI.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T10:25:00.000Z",
+      "decision": "User approved for merge (Phase 5). Proceeding to Phase 6: stage QA-007 files, commit, push, and open PR.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-17T10:20:00.000Z",
+      "decision": "Validate done for QA-007: manifests 1 success, 0 failures; DoD met (1/1 passed 3 runs, no sleeps/URLs); controls 14/15; cost $0.0143. Awaiting HITL approval (Phase 5).",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T10:15:00.000Z",
+      "decision": "Generate done for QA-007 (Jira QA-8, run r1): automation-engineer wrote test, then user set TEST_PRODUCT_1/2/3 in .env; heal-loop GREEN on attempt 1 (3/3 passed); 0 repairs; budget ok.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T10:10:00.000Z",
+      "decision": "User approved case QA-007 (Jira QA-8) for generate (run uc15-QA-8-r1). Fetched and scanned clean this session, so no re-fetch. New env vars needed: TEST_PRODUCT_1, TEST_PRODUCT_2, TEST_PRODUCT_3.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-17T10:10:00.000Z",
+      "decision": "New run uc15-QA-8-r1 started for --jira-key QA-8; previous cases, results and approval cleared, decisions and corrections retained. Note: QA-7 (QA-006) PR creation still pending (GitHub MCP unreachable).",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T10:05:00.000Z",
+      "decision": "GitHub MCP blocking root cause documented: Corporate firewall blocks github.mcp.anthropic.com (DNS ENOTFOUND). GitHub API (api.github.com) is reachable. CLAUDE.md updated with IT troubleshooting section and allowlist request template. Commit abc646d pushed with documentation. Phase 6 (merge) now has manual PR fallback documented.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T10:00:00.000Z",
+      "decision": "Phase 6 (merge) retry: GitHub MCP reconnect attempted but still unreachable (ENOTFOUND). Commit fa5493a confirmed on origin/feature/uc15-automation. Next: manual PR creation via GitHub web UI or await MCP recovery.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T09:48:52.712Z",
+      "decision": "Phase 6 (merge): Commit fa5493a pushed to origin/feature/uc15-automation. PR creation blocked: GitHub MCP server unreachable (ENOTFOUND github.mcp.anthropic.com). Awaiting GitHub MCP recovery or manual PR creation via web UI.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T09:48:14.898Z",
+      "decision": "User approved for merge (Phase 5). Proceeding to Phase 6: stage QA-006 files, commit, push, and open PR.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-17T09:47:42.098Z",
+      "decision": "Validate done for QA-006: manifests 1 success, 0 failures; DoD met (1/1 passed 3 runs, no sleeps/URLs); controls 14/15; cost $0.0103. Approval from prior QA-001/QA-005 runs is still valid.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T09:45:48.964Z",
+      "decision": "User approved case QA-006 (Jira QA-7) for generate (run uc15-QA-7-r3). Fetched and scanned clean this session, so no re-fetch.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-17T09:45:20.131Z",
+      "decision": "New run uc15-QA-7-r3 started; QA-7 fetched via MCP (label now present), scanned clean. Provisional requirementId REQ-CART-002 (Jira has no requirement field); needs product-owner confirmation. New env var needed: none beyond TEST_USER, TEST_PASSWORD, TEST_PRODUCT. Awaiting user case approval before generate.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T00:03:00.000Z",
+      "decision": "Fetch for QA-7 (run r2) stopped again: issue returned with key QA-7 and status Approved, but labels is still empty (required: uc15). Nothing normalized, scanned or saved. Needs a human to add the uc15 label in Jira, then re-run /uc15-run --jira-key QA-7.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T00:02:00.000Z",
+      "decision": "New run uc15-QA-7-r2 started for --jira-key QA-7; previous cases and results cleared, decisions and corrections retained.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T00:01:00.000Z",
+      "decision": "Fetch for QA-7 stopped: issue returned with key QA-7 and status Approved, but labels is empty (required: uc15). Nothing normalized, scanned or saved. Needs a human to add the uc15 label in Jira, then re-run /uc15-run --jira-key QA-7.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T00:00:00.000Z",
+      "decision": "New run uc15-QA-7-r1 started for --jira-key QA-7; previous cases and results cleared, decisions and corrections retained. Note: QA-5 PR creation (GitHub MCP unreachable) was still pending from run r3.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-16T11:25:00.000Z",
+      "decision": "Phase 6 (merge): Commit b9b7a44 pushed to origin/feature/uc15-automation. PR creation blocked: GitHub MCP server persistent CONNECT_TIMEOUT (Version negotiation probe timed out). Retried 13+ times over 2+ minutes; server unresponsive. Awaiting GitHub MCP recovery or manual PR creation via web UI.",
+      "by": "coordinator"
+    },
     {
       "when": "2026-12-16T11:21:00.000Z",
       "decision": "User approved for merge (Phase 5). Proceeding to Phase 6: stage QA-005 files, commit, push, and open PR.",
@@ -201,6 +361,71 @@
       "when": "2026-12-14T21:00:00+05:30",
       "decision": "Archive the 2026-12-04 approval; the new batch needs a fresh, scoped human approval before any external write",
       "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T11:55:38.592Z",
+      "decision": "Phase 6 (merge): Commit e8c0025 pushed to origin/feature/uc15-automation. PR creation blocked: GitHub MCP server unreachable (ENOTFOUND github.mcp.anthropic.com). Manual PR creation required via GitHub web UI.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-17T11:56:32.763Z",
+      "decision": "Phase 6 (merge) complete: Commit e8c0025 pushed to origin/feature/uc15-automation; PR created manually via GitHub web UI. QA-007 (Jira QA-8) test completed. Run uc15-QA-8-r4 finished.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-18T07:15:45.737Z",
+      "decision": "New run uc15-QA-7-r4 started for --jira-key QA-7; previous cases, results and approval cleared, decisions and corrections retained.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-18T07:16:22.540Z",
+      "decision": "QA-7 (QA-006) fetched via MCP and scanned clean; awaiting user case approval before generate. Provisional requirementId REQ-CART-002. Env vars: TEST_USER, TEST_PASSWORD, TEST_PRODUCT.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-18T07:17:12.211Z",
+      "decision": "User approved case QA-006 (Jira QA-7) for generate (run uc15-QA-7-r4). Fetched and scanned clean this session, so no re-fetch. Invoking automation-engineer.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-18T07:18:24.258Z",
+      "decision": "Generate done for QA-006 (Jira QA-7, run r4): automation-engineer reused existing files unchanged; passed 3/3, 0 repairs; budget ok. Proceeding to validate.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-18T07:19:01.680Z",
+      "decision": "Validate done for QA-006: manifests 5 valid, 0 failures; DoD met (1/1 passed 3 runs, no sleeps/URLs); controls 14/15; cost $0.0116. Summary rewritten.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-18T07:23:17.531Z",
+      "decision": "Phase 6 (merge): Branch feature/uc15-automation pushed to origin. PR creation blocked: GitHub MCP server unreachable (ENOTFOUND github.mcp.anthropic.com). Manual PR creation required via GitHub web UI.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-18T07:23:33.370Z",
+      "decision": "Phase 6 (merge) complete: Branch feature/uc15-automation pushed to origin; PR created manually via GitHub web UI. QA-006 (Jira QA-7) test completed. Run uc15-QA-7-r4 finished.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-18T07:28:00.000Z",
+      "decision": "Phase 1.2 (fetch) complete: QA-006 (Jira QA-7) fetched, key/label/status verified, scan-untrusted clean. Case data normalized with env refs for test data.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-18T07:28:30.000Z",
+      "decision": "User approved case QA-006 (Jira QA-7) for generate (run uc15-QA-7-r5). Fetched and scanned clean this session, so no re-fetch.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-18T07:35:00.000Z",
+      "decision": "Generate done for QA-006 (Jira QA-7, run r5): automation-engineer reused existing files unchanged; passed 3/3, 0 repairs; budget ok (19469 tokens).",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-18T07:40:00.000Z",
+      "decision": "Validate done for QA-006: manifests 5 valid, 0 failures; DoD met (1/1 passed 3 runs, no sleeps/URLs); controls 14/15; cost $0.0738. Summary rewritten, awaiting approval.",
+      "by": "coordinator"
     }
   ],
   "corrections": [
@@ -226,10 +451,11 @@
   ],
   "cases": [
     {
-      "caseId": "QA-005",
-      "jiraKey": "QA-5",
+      "caseId": "QA-006",
+      "jiraKey": "QA-7",
       "status": "pending"
     }
   ],
-  "jiraSource": "mcp__jira__getJiraIssue / cloudId: 8dad76da-c218-42ad-9a74-b78c26ce6aa4"
+  "jiraSource": "mcp__jira__getJiraIssue / cloudId: 8dad76da-c218-42ad-9a74-b78c26ce6aa4",
+  "results": []
 }

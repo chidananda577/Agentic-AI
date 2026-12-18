@@ -12,5 +12,5 @@
     { "runNumber": 2, "passed": true },
     { "runNumber": 3, "passed": true }
   ],
-  "notes": "Lint clean, heal-loop green on attempt 1, 3/3 repeat runs passed. Also uses pages/LoginPage.ts and pages/ProductsPage.ts."
+  "notes": "Run uc15-QA-7-r5 (reuse, files unchanged): lint clean, heal-loop green on attempt 1, 3/3 repeat runs passed. Also uses pages/LoginPage.ts and pages/ProductsPage.ts."
 }
