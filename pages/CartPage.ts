@@ -4,6 +4,7 @@ export class CartPage {
   readonly title: Locator;
   readonly cartItems: Locator;
   readonly cartBadge: Locator;
+  readonly checkoutButton: Locator;
 
   constructor(private readonly page: Page) {
     // CSS fallback: app uses data-test (not data-testid), so getByTestId finds nothing.
@@ -11,6 +12,7 @@ export class CartPage {
     this.cartBadge = page.locator('[data-test="shopping-cart-badge"]');
     this.title = page.locator('[data-test="title"]');
     this.cartItems = page.locator('[data-test="inventory-item"]');
+    this.checkoutButton = page.getByRole('button', { name: 'Checkout' });
   }
 
   cartItem(productName: string): Locator {
@@ -41,5 +43,14 @@ export class CartPage {
 
   itemQuantity(productName: string): Locator {
     return this.cartItem(productName).locator('[data-test="item-quantity"]');
+  }
+
+  async checkout() {
+    await this.checkoutButton.click();
+  }
+
+  async goto() {
+    await this.page.goto(`${process.env.BASE_URL}/cart`);
+    await this.page.waitForLoadState('domcontentloaded');
   }
 }
