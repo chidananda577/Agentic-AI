@@ -1,12 +1,17 @@
 {
-  "approvedBy": "User",
-  "what": "UC-QA-007 test for Jira QA-8",
-  "when": "2026-12-21T11:53:44.967Z",
+  "approvedBy": "user",
+  "what": "UC-QA-006 test for removing product from cart (Jira QA-7, REQ-CART-002)",
+  "when": "2026-12-21T15:56:07.092Z",
   "actions": [
-    "git-stage",
-    "git-commit",
-    "git-push",
-    "pr-create"
+    "Commit test file and page objects to main",
+    "Push to GitHub",
+    "Open pull request"
   ],
-  "approvalMaxAgeHours": 24
+  "caseId": "QA-006",
+  "jiraKey": "QA-7",
+  "requirementId": "REQ-CART-002",
+  "testFile": "tests/UC-QA-006-remove-from-cart.spec.ts",
+  "manifestPath": "workspace/artifacts/automation-engineer/QA-006/QA-006-manifest.json",
+  "validationScore": "5/5",
+  "riskLevel": "low"
 }
