@@ -1,7 +1,17 @@
 {
   "runId": "uc15-QA-1-r7",
-  "phase": "2",
+  "phase": "complete",
   "decisions": [
+    {
+      "when": "2026-12-21T10:30:50.000Z",
+      "decision": "Phase 6 (merge) complete: Commit 84c5bed pushed to origin/feature/uc15-automation; PR created manually via GitHub web UI and merged to main. QA-001 (Jira QA-1) test completed. Run uc15-QA-1-r7 finished.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-21T10:30:40.000Z",
+      "decision": "Phase 6 (merge): Commit 84c5bed pushed to origin/feature/uc15-automation. PR creation blocked: GitHub MCP server unreachable (ENOTFOUND github.mcp.anthropic.com). Manual PR creation required via GitHub web UI.",
+      "by": "coordinator"
+    },
     {
       "when": "2026-12-21T10:08:41.459Z",
       "decision": "User approved case QA-001 (Jira QA-1) for generate (run uc15-QA-1-r7). Fetched and scanned clean this session, so no re-fetch.",
