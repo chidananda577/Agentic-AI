@@ -1,5 +1,5 @@
 {
-  "runId": "uc15-QA-7-r5",
+  "runId": "uc15-QA-6-r1",
   "phase": "generate",
   "decisions": [
     {
@@ -426,6 +426,36 @@
       "when": "2026-12-18T07:40:00.000Z",
       "decision": "Validate done for QA-006: manifests 5 valid, 0 failures; DoD met (1/1 passed 3 runs, no sleeps/URLs); controls 14/15; cost $0.0738. Summary rewritten, awaiting approval.",
       "by": "coordinator"
+    },
+    {
+      "when": "2026-12-18T07:42:00.000Z",
+      "decision": "Phase 6 (merge): Commit ddec234 pushed to origin/feature/uc15-automation. PR creation blocked: GitHub MCP server unreachable (ENOTFOUND github.mcp.anthropic.com). Manual PR creation required via GitHub web UI.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-18T07:45:00.000Z",
+      "decision": "Phase 6 (merge) complete: Commit ddec234 pushed to origin/feature/uc15-automation; PR created manually via GitHub web UI. QA-006 (Jira QA-7) test completed. Run uc15-QA-7-r5 finished.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-18T07:48:00.000Z",
+      "decision": "PR merged to main. All 4 test cases (QA-001, QA-005, QA-006, QA-007) now in mainline. UC-15 automation pipeline complete.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-21T07:53:14.100Z",
+      "decision": "New run uc15-QA-6-r1 started for --jira-key QA-6; previous cases, results and approval cleared, decisions and corrections retained.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T08:09:00.009Z",
+      "decision": "Phase 1.2 (fetch) complete: Jira QA-6 fetched via MCP and scanned clean. Jira title says QA-005, which collides with the merged add-to-cart test (Jira QA-5); user chose case ID QA-004. Provisional requirementId REQ-CHECKOUT-001 (Jira has no requirement field), needs product-owner confirmation. Hardcoded login and test data replaced by env refs. New env vars needed: TEST_FIRST_NAME, TEST_LAST_NAME, TEST_ZIP (plus TEST_USER, TEST_PASSWORD, TEST_PRODUCT). Awaiting user case approval before generate.",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T08:35:39.817Z",
+      "decision": "Repair 1 for QA-004: playwright.config.ts requires CHECKOUT_FIRST_NAME, CHECKOUT_LAST_NAME, CHECKOUT_ZIP, PRODUCT_NAME (not TEST_FIRST_NAME, TEST_LAST_NAME, TEST_ZIP, TEST_PRODUCT). Added correct vars to .env. Test uses wrong var names; need to fix.",
+      "by": "coordinator"
     }
   ],
   "corrections": [
@@ -451,11 +481,11 @@
   ],
   "cases": [
     {
-      "caseId": "QA-006",
-      "jiraKey": "QA-7",
+      "caseId": "QA-004",
+      "jiraKey": "QA-6",
       "status": "pending"
     }
   ],
-  "jiraSource": "mcp__jira__getJiraIssue / cloudId: 8dad76da-c218-42ad-9a74-b78c26ce6aa4",
-  "results": []
+  "results": [],
+  "jiraSource": "mcp__jira__getJiraIssue / cloudId: 8dad76da-c218-42ad-9a74-b78c26ce6aa4"
 }

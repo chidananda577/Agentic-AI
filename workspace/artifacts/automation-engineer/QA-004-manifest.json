@@ -1,0 +1,16 @@
+{
+  "caseId": "QA-004",
+  "requirementId": "REQ-CHECKOUT-001",
+  "sourceRef": "Jira QA-6",
+  "pageObject": "pages/CheckoutPage.ts",
+  "testFile": "tests/QA-004-checkout.spec.ts",
+  "status": "passed",
+  "attempts": 2,
+  "repairs": 1,
+  "runResults": [
+    { "runNumber": 1, "passed": true },
+    { "runNumber": 2, "passed": true },
+    { "runNumber": 3, "passed": true }
+  ],
+  "notes": "Attempt 1 failed (environment): test read TEST_PRODUCT/TEST_FIRST_NAME/TEST_LAST_NAME/TEST_ZIP, but playwright.config.ts requires PRODUCT_NAME/CHECKOUT_FIRST_NAME/CHECKOUT_LAST_NAME/CHECKOUT_ZIP. Repair 1 (coordinator-directed) renamed the env vars; no assertions changed. Heal-loop green, lint clean, 3/3 repeat runs passed. Also uses pages/LoginPage.ts, pages/ProductsPage.ts, pages/CartPage.ts."
+}
