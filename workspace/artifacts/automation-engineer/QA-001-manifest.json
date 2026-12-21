@@ -1,15 +1,30 @@
 {
   "caseId": "QA-001",
-  "requirementId": "REQ-AUTH-001",
+  "jiraKey": "QA-1",
   "sourceRef": "Jira QA-1",
-  "pageObject": "pages/LoginPage.ts",
-  "testFile": "tests/QA-001-valid-login.spec.ts",
-  "status": "passed",
-  "attempts": 1,
+  "requirementId": "REQ-AUTH-001",
+  "title": "QA-001: Successful login with a valid standard user",
+  "testFile": "tests/UC-QA-001-valid-login.spec.ts",
+  "pageObjects": ["pages/LoginPage.ts"],
+  "status": "pass",
+  "runs": [
+    {
+      "attempt": 1,
+      "result": "pass",
+      "runTime": "1.4s"
+    },
+    {
+      "attempt": 2,
+      "result": "pass",
+      "runTime": "1.0s"
+    },
+    {
+      "attempt": 3,
+      "result": "pass",
+      "runTime": "1.0s"
+    }
+  ],
   "repairs": 0,
-  "runResults": [
-    {"runNumber": 1, "passed": true},
-    {"runNumber": 2, "passed": true},
-    {"runNumber": 3, "passed": true}
-  ]
+  "duration": 6.6,
+  "summary": "Generated UC-QA-001-valid-login test using LoginPage POM to verify successful login flow. Test opens the login page, enters TEST_USER and TEST_PASSWORD credentials, and validates redirect to /inventory.html with product list visible. All assertions use web-first locators (getByRole, getByText) following UC-15 standards. Test passed 3 consecutive runs with no repairs needed."
 }

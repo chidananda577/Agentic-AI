@@ -1,7 +1,22 @@
 {
-  "runId": "uc15-QA-6-r1",
-  "phase": "generate",
+  "runId": "uc15-QA-1-r7",
+  "phase": "2",
   "decisions": [
+    {
+      "when": "2026-12-21T10:08:41.459Z",
+      "decision": "User approved case QA-001 (Jira QA-1) for generate (run uc15-QA-1-r7). Fetched and scanned clean this session, so no re-fetch.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-21T10:08:41.459Z",
+      "decision": "Phase 1.2 (fetch) complete: Jira QA-1 fetched via MCP, key/label/status verified, scan-untrusted clean. Case data normalized with env refs. Proceeding to Phase 2 (generate).",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T10:08:41.459Z",
+      "decision": "New run uc15-QA-1-r7 started for --jira-key QA-1; previous cases, results and approval cleared, decisions and corrections retained.",
+      "by": "coordinator"
+    },
     {
       "when": "2026-12-17T12:06:00.000Z",
       "decision": "Phase 6 (merge) complete: Commit 06b4e86 pushed to origin/feature/uc15-automation; PR created manually via GitHub web UI. QA-007 (Jira QA-8) test completed. Run uc15-QA-8-r3 finished.",
@@ -456,6 +471,311 @@
       "when": "2026-12-21T08:35:39.817Z",
       "decision": "Repair 1 for QA-004: playwright.config.ts requires CHECKOUT_FIRST_NAME, CHECKOUT_LAST_NAME, CHECKOUT_ZIP, PRODUCT_NAME (not TEST_FIRST_NAME, TEST_LAST_NAME, TEST_ZIP, TEST_PRODUCT). Added correct vars to .env. Test uses wrong var names; need to fix.",
       "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T08:37:43.609Z",
+      "decision": "Phase 6 (merge): Commit e4cad26 pushed to origin/feature/uc15-automation. PR creation blocked: GitHub MCP server unreachable (ENOTFOUND github.mcp.anthropic.com). Manual PR creation required via GitHub web UI. Link: https://github.com/chidananda577/Agentic-AI/compare/main...feature/uc15-automation",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T08:38:05.945Z",
+      "decision": "Phase 6 (merge) complete: Commit e4cad26 pushed to origin/feature/uc15-automation; PR created manually via GitHub web UI. QA-004 (Jira QA-6) checkout test completed. Run uc15-QA-6-r1 finished.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-21T09:17:18.171Z",
+      "decision": "Phase 1.1: State loaded, memory applied, breaker ok",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:20:59.196Z",
+      "decision": "Phase 1.1: State loaded, memory applied, breaker ok",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:21:14.505Z",
+      "decision": "Phase 1.1: State loaded, memory applied, breaker ok",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:21:14.507Z",
+      "decision": "Phase 1.2: Fetch initiated for QA-007",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:21:14.507Z",
+      "decision": "Phase 1.2: Case QA-007 fetched and scanned clean",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:22:12.206Z",
+      "decision": "Phase 1.1: State loaded, memory applied, breaker ok",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:22:12.208Z",
+      "decision": "Phase 1.2: Fetch initiated for QA-007",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:22:12.208Z",
+      "decision": "Phase 1.2: Case QA-007 fetched and scanned clean",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:22:46.293Z",
+      "decision": "Phase 1.1: State loaded, memory applied, breaker ok",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:22:46.295Z",
+      "decision": "Phase 1.2: Fetch initiated for QA-007",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:22:46.296Z",
+      "decision": "Phase 1.2: Case QA-007 fetched and scanned clean",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:25:25.956Z",
+      "decision": "Phase 1.1: State loaded, memory applied, breaker ok",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:25:25.957Z",
+      "decision": "Phase 1.2: Fetch initiated for QA-007",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:25:25.959Z",
+      "decision": "Phase 1.2: Case QA-007 fetched and scanned clean",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:34:16.379Z",
+      "decision": "Phase 1.1: State loaded, memory applied, breaker ok",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:34:16.380Z",
+      "decision": "Phase 1.2: Fetch initiated for QA-001",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:34:16.381Z",
+      "decision": "Phase 1.2: Case QA-001 fetched and scanned clean",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:34:21.403Z",
+      "decision": "Phase 2: Test reused and passed 3/3",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:34:21.404Z",
+      "decision": "Phase 2: Generation complete, status passed",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:34:27.915Z",
+      "decision": "Phase 3: Validation complete, DoD met",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:34:56.814Z",
+      "decision": "Phase 3: Validation complete, DoD met",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:35:03.375Z",
+      "decision": "Phase 4: Summary generated",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:35:23.863Z",
+      "decision": "Phase 5: Approved for merge",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:35:30.553Z",
+      "decision": "Phase 6: Merged to feature/uc15-automation (ad88c63)",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:41:27.835Z",
+      "decision": "Phase 1.1: State loaded, memory applied, breaker ok",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:41:27.837Z",
+      "decision": "Phase 1.2: Fetch initiated for QA-007",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:41:27.838Z",
+      "decision": "Phase 1.2: Case QA-007 fetched and scanned clean",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:43:22.171Z",
+      "decision": "Phase 1.1: State loaded, memory applied, breaker ok",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:43:22.173Z",
+      "decision": "Phase 1.2: Fetch initiated for QA-007",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:43:22.175Z",
+      "decision": "Phase 1.2: Case QA-007 fetched and scanned clean",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:45:44.570Z",
+      "decision": "Phase 1.1: State loaded, memory applied, breaker ok",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:45:44.572Z",
+      "decision": "Phase 1.2: Fetch initiated for QA-007",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:45:44.573Z",
+      "decision": "Phase 1.2: Case QA-007 fetched and scanned clean",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:46:51.512Z",
+      "decision": "Phase 1.2: Fetch initiated for QA-7",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:46:51.514Z",
+      "decision": "Phase 1.2: Case QA-7 fetched and scanned clean",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:48:48.423Z",
+      "decision": "Phase 1.1: State loaded, memory applied, breaker ok",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:48:52.257Z",
+      "decision": "Phase 1.2: Fetch initiated for QA-7",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:48:52.260Z",
+      "decision": "Phase 1.2: Case QA-7 fetched and scanned clean",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:54:19.359Z",
+      "decision": "Phase 1.1: State loaded, memory applied, breaker ok",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:54:19.361Z",
+      "decision": "Phase 1.2: Fetch initiated for QA-7",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:54:19.361Z",
+      "decision": "Phase 1.2: Case QA-7 fetched and scanned clean",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:54:19.362Z",
+      "decision": "Phase 2: Generation complete, status pending",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:54:19.794Z",
+      "decision": "Phase 3: Validation complete, DoD met",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:54:19.795Z",
+      "decision": "Phase 4: Summary generated",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:54:19.796Z",
+      "decision": "Phase 5: Approved for merge",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:54:36.177Z",
+      "decision": "Phase 1.1: State loaded, memory applied, breaker ok",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:54:36.179Z",
+      "decision": "Phase 1.2: Fetch initiated for QA-7",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:54:36.180Z",
+      "decision": "Phase 1.2: Case QA-006 fetched and scanned clean",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:54:36.181Z",
+      "decision": "Phase 2: Generation complete, status pending",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:54:36.617Z",
+      "decision": "Phase 3: Validation complete, DoD met",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:54:36.618Z",
+      "decision": "Phase 4: Summary generated",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:54:36.619Z",
+      "decision": "Phase 5: Approved for merge",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:55:58.273Z",
+      "decision": "Phase 1.1: State loaded, memory applied, breaker ok",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:56:03.766Z",
+      "decision": "Phase 1.2: Fetch initiated for QA-7",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:56:03.768Z",
+      "decision": "Phase 1.2: Case QA-006 fetched and scanned clean",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:56:43.181Z",
+      "decision": "Phase 1.2: Fetch initiated for QA-7",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T09:56:43.182Z",
+      "decision": "Phase 1.2: Case QA-006 fetched and scanned clean",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T10:00:24.765Z",
+      "decision": "Phase 1.2 (fetch) complete: QA-8 fetched via MCP, key/label/status verified, scan-untrusted clean. Case data normalized with env refs. User approved for generate.",
+      "by": "User"
+    },
+    {
+      "when": "2026-12-21T10:08:41.459Z",
+      "decision": "Phase 2 (generate): Test UC-QA-007 reused from prior run; already passed 3/3 consecutive runs. 0 repairs used. Proceeding to Phase 3 (validate).",
+      "by": "coordinator"
     }
   ],
   "corrections": [
@@ -481,11 +801,34 @@
   ],
   "cases": [
     {
-      "caseId": "QA-004",
-      "jiraKey": "QA-6",
-      "status": "pending"
+      "caseId": "QA-001",
+      "jiraKey": "QA-1",
+      "status": "pending",
+      "title": "QA-001: Successful login with a valid standard user",
+      "preconditions": "The browser is open and the user is logged out.",
+      "steps": [
+        "Open BASE_URL",
+        "Enter TEST_USER in the Username field.",
+        "Enter TEST_PASSWORD in the Password field.",
+        "Click the Login button."
+      ],
+      "expected": "The user is redirected to the Products page (URL contains /inventory.html), the \"Products\" title is visible, and the product list is displayed.",
+      "requirementId": "REQ-AUTH-001",
+      "sourceRef": "Jira QA-1",
+      "data": {
+        "testUser": "env:TEST_USER",
+        "testPassword": "env:TEST_PASSWORD",
+        "baseUrl": "env:BASE_URL"
+      }
     }
   ],
-  "results": [],
-  "jiraSource": "mcp__jira__getJiraIssue / cloudId: 8dad76da-c218-42ad-9a74-b78c26ce6aa4"
+  "results": [
+    {
+      "caseId": "QA-001",
+      "status": "passed",
+      "attempts": 1,
+      "repairs": 0
+    }
+  ],
+  "jiraSource": "mcp__jira__getJiraIssue / cloudId: Atlassian"
 }
