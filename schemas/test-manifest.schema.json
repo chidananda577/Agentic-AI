@@ -1,0 +1,62 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Test Manifest",
+  "description": "Output manifest from automation-engineer agent per test case",
+  "type": "object",
+  "required": ["caseId", "jiraKey", "testFile", "pageObjects", "status"],
+  "properties": {
+    "caseId": {
+      "type": "string",
+      "description": "Case identifier (e.g., QA-001)"
+    },
+    "jiraKey": {
+      "type": "string",
+      "description": "Jira key for traceability"
+    },
+    "requirementId": {
+      "type": "string",
+      "description": "Requirement ID"
+    },
+    "testFile": {
+      "type": "string",
+      "description": "Path to generated test file (relative to repo root)"
+    },
+    "pageObjects": {
+      "type": "array",
+      "description": "Page object files created/modified",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": ["pass", "fail", "needs-human"],
+      "description": "Final test status after repairs"
+    },
+    "runs": {
+      "type": "array",
+      "description": "Run attempts (3-run rule)",
+      "items": {
+        "type": "object",
+        "properties": {
+          "attempt": { "type": "number" },
+          "result": { "type": "string", "enum": ["pass", "fail"] },
+          "error": { "type": "string" },
+          "timestamp": { "type": "string" }
+        }
+      }
+    },
+    "repairs": {
+      "type": "number",
+      "description": "Number of repair attempts (max 3)"
+    },
+    "duration": {
+      "type": "number",
+      "description": "Total duration in seconds"
+    },
+    "summary": {
+      "type": "string",
+      "description": "5-line summary of generation and results"
+    }
+  }
+}

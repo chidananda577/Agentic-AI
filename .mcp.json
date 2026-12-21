@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/anthropics/mcp-servers/main/server.schema.json",
+  "mcp": {
+    "servers": [
+      {
+        "name": "jira",
+        "url": "jira.mcp.anthropic.com",
+        "env": {
+          "JIRA_URL": "${JIRA_URL}",
+          "JIRA_EMAIL": "${JIRA_EMAIL}",
+          "JIRA_API_TOKEN": "${JIRA_API_TOKEN}"
+        }
+      },
+      {
+        "name": "github",
+        "url": "github.mcp.anthropic.com",
+        "env": {
+          "GITHUB_TOKEN": "${GITHUB_TOKEN}",
+          "GITHUB_OWNER": "${GITHUB_OWNER}",
+          "GITHUB_REPO": "${GITHUB_REPO}"
+        }
+      }
+    ]
+  }
+}

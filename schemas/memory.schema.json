@@ -1,0 +1,46 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Long-term Memory",
+  "description": "Environment facts approved by QA lead (flaky tests, locator hints)",
+  "type": "object",
+  "properties": {
+    "flakyTests": {
+      "type": "array",
+      "description": "Known flaky tests with workarounds",
+      "items": {
+        "type": "object",
+        "properties": {
+          "testId": { "type": "string" },
+          "flakiness": { "type": "string", "enum": ["intermittent", "network-dependent", "timing-sensitive"] },
+          "workaround": { "type": "string" },
+          "approvedBy": { "type": "string" }
+        }
+      }
+    },
+    "locatorHints": {
+      "type": "array",
+      "description": "Known locator issues and preferred selectors",
+      "items": {
+        "type": "object",
+        "properties": {
+          "page": { "type": "string" },
+          "element": { "type": "string" },
+          "hint": { "type": "string" },
+          "preferredLocator": { "type": "string" }
+        }
+      }
+    },
+    "environmentQuirks": {
+      "type": "array",
+      "description": "Environment-specific issues",
+      "items": {
+        "type": "object",
+        "properties": {
+          "environment": { "type": "string" },
+          "issue": { "type": "string" },
+          "workaround": { "type": "string" }
+        }
+      }
+    }
+  }
+}

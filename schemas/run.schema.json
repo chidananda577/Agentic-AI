@@ -1,0 +1,41 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Run State",
+  "description": "Current phase state, case queue, decisions, and corrections",
+  "type": "object",
+  "required": ["phase", "timestamp", "cases"],
+  "properties": {
+    "phase": {
+      "type": "number",
+      "enum": [0, 1.1, 1.2, 2, 3, 4, 5, 6],
+      "description": "Current phase: 0=load state, 1.1=fetch, 1.2=approve, 2=generate, 3=validate, 4=report, 5=approval, 6=merge"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When this state was written"
+    },
+    "cases": {
+      "type": "array",
+      "description": "Queue of test cases",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "jiraKey": { "type": "string" },
+          "status": { "type": "string", "enum": ["pending", "in-progress", "pass", "fail", "needs-human"] },
+          "repairs": { "type": "number" }
+        }
+      }
+    },
+    "decisions": {
+      "type": "object",
+      "description": "User decisions and corrections",
+      "additionalProperties": true
+    },
+    "summary": {
+      "type": "string",
+      "description": "Phase summary (40 lines max) for next session"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "permissions": {
+    "read": [
+      "*.md",
+      "*.ts",
+      "*.js",
+      "*.json",
+      "pages/**",
+      "tests/**",
+      "schemas/**",
+      "scripts/**",
+      "workspace/**",
+      ".claude/**",
+      ".env.example"
+    ],
+    "deny": [
+      ".env",
+      ".env.local",
+      ".claude/settings.local.json"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": ".claude/hooks/PreToolUse.js",
+    "PostToolUse": ".claude/hooks/PostToolUse.js"
+  },
+  "environment": {
+    "BASE_URL": "${BASE_URL}",
+    "TEST_USER": "${TEST_USER}",
+    "TEST_PASSWORD": "${TEST_PASSWORD}",
+    "LOCKED_OUT_USER": "${LOCKED_OUT_USER}",
+    "LOCKED_OUT_PASSWORD": "${LOCKED_OUT_PASSWORD}",
+    "INVALID_PASSWORD": "${INVALID_PASSWORD}",
+    "JIRA_URL": "${JIRA_URL}",
+    "JIRA_EMAIL": "${JIRA_EMAIL}",
+    "JIRA_API_TOKEN": "${JIRA_API_TOKEN}",
+    "JIRA_PROJECT_KEY": "${JIRA_PROJECT_KEY}",
+    "JIRA_LABEL": "${JIRA_LABEL}",
+    "JIRA_STATUS": "${JIRA_STATUS}",
+    "GITHUB_TOKEN": "${GITHUB_TOKEN}",
+    "GITHUB_OWNER": "${GITHUB_OWNER}",
+    "GITHUB_REPO": "${GITHUB_REPO}",
+    "PLAYWRIGHT_TIMEOUT": "${PLAYWRIGHT_TIMEOUT}",
+    "MCP_DEBUG": "${MCP_DEBUG}",
+    "DEBUG": "${DEBUG}"
+  }
+}

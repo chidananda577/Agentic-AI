@@ -1,0 +1,59 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Approved Test Case",
+  "description": "Single test case from Jira, approved for automation",
+  "type": "object",
+  "required": ["id", "jiraKey", "requirementId", "title", "steps", "expected"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique case ID"
+    },
+    "jiraKey": {
+      "type": "string",
+      "description": "Jira issue key (e.g., QA-001)"
+    },
+    "requirementId": {
+      "type": "string",
+      "description": "Requirement ID for traceability (e.g., REQ-AUTH-001)"
+    },
+    "title": {
+      "type": "string",
+      "description": "Human-readable test case title"
+    },
+    "preconditions": {
+      "type": "string",
+      "description": "Pre-conditions or setup needed"
+    },
+    "steps": {
+      "type": "array",
+      "description": "Ordered list of test steps",
+      "items": {
+        "type": "string"
+      }
+    },
+    "expected": {
+      "type": "array",
+      "description": "Expected outcomes (one per step or final)",
+      "items": {
+        "type": "string"
+      }
+    },
+    "data": {
+      "type": "object",
+      "description": "Test data sources (e.g., {'username': 'env:TEST_USER'})",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "sourceRef": {
+      "type": "string",
+      "description": "Source reference for traceability"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["Approved", "In Progress", "Failed"],
+      "description": "Current status"
+    }
+  }
+}
