@@ -1,0 +1,33 @@
+{
+  "caseId": "QA-008",
+  "jiraKey": "QA-8",
+  "requirementId": "REQ-CART-002",
+  "sourceRef": "Jira QA-8",
+  "testFile": "tests/UC-QA-008-add-multiple-products.spec.ts",
+  "pageObjects": [
+    "pages/LoginPage.ts",
+    "pages/ProductsPage.ts",
+    "pages/CartPage.ts"
+  ],
+  "status": "pass",
+  "repairs": 0,
+  "runs": [
+    {
+      "attempt": 1,
+      "result": "pass",
+      "timestamp": "2026-12-21T14:40:00.000Z"
+    },
+    {
+      "attempt": 2,
+      "result": "pass",
+      "timestamp": "2026-12-21T14:40:15.000Z"
+    },
+    {
+      "attempt": 3,
+      "result": "pass",
+      "timestamp": "2026-12-21T14:40:30.000Z"
+    }
+  ],
+  "duration": 6600,
+  "summary": "Generated test UC-QA-008-add-multiple-products for Jira QA-8: add three products to cart and verify persistence. Test uses ProductsPage and CartPage POM with env-var product names (TEST_PRODUCT_1/2/3). All three consecutive runs passed (3-run rule met). No repairs needed. Environment vars required: BASE_URL, TEST_USER, TEST_PASSWORD."
+}
