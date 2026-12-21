@@ -3,20 +3,22 @@ import { Page, Locator } from '@playwright/test';
 export class ProductsPage {
   readonly title: Locator;
   readonly productList: Locator;
+  readonly productItems: Locator;
   readonly cartBadge: Locator;
   readonly cartLink: Locator;
 
   constructor(private readonly page: Page) {
-    // Products title is a span with data-test="title" and no heading role
-    this.title = page.getByTestId('title');
-    this.productList = page.getByTestId('inventory-list');
-    // Cart link has no accessible name (icon only), so test id is the best option
-    this.cartLink = page.getByTestId('shopping-cart-link');
-    this.cartBadge = page.getByTestId('shopping-cart-badge');
+    // CSS fallback: app uses data-test (not data-testid); title is a span with no heading role
+    this.title = page.locator('[data-test="title"]');
+    this.productList = page.locator('[data-test="inventory-list"]');
+    this.productItems = this.productList.locator('[data-test="inventory-item"]');
+    // CSS fallback: cart link has no accessible name (icon only); data-test attribute
+    this.cartLink = page.locator('[data-test="shopping-cart-link"]');
+    this.cartBadge = page.locator('[data-test="shopping-cart-badge"]');
   }
 
   productCard(productName: string): Locator {
-    return this.productList.getByTestId('inventory-item').filter({ hasText: productName });
+    return this.productList.locator('[data-test="inventory-item"]').filter({ hasText: productName });
   }
 
   addToCartButton(productName: string): Locator {
@@ -28,8 +30,7 @@ export class ProductsPage {
   }
 
   async getPrice(productName: string): Promise<string> {
-    const price = this.productCard(productName).getByTestId('inventory-item-price');
-    await price.waitFor();
+    const price = this.productCard(productName).locator('[data-test="inventory-item-price"]');
     return (await price.textContent()) ?? '';
   }
 
