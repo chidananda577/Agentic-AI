@@ -8,7 +8,7 @@ export class LoginPage {
   readonly errorMessage: Locator;
 
   constructor(private readonly page: Page) {
-    this.errorMessage = page.getByTestId('error');
+    this.errorMessage = page.getByText(/Epic sadface|locked out/i);
     this.username = page.getByPlaceholder('Username');
     this.password = page.getByPlaceholder('Password');
     this.loginButton = page.getByRole('button', { name: 'Login' });

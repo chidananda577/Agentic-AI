@@ -1,0 +1,30 @@
+{
+  "caseId": "QA-002",
+  "jiraKey": "QA-2",
+  "sourceRef": "Jira QA-2",
+  "requirementId": "REQ-AUTH-002",
+  "title": "QA-002: Login is blocked for a locked-out user",
+  "testFile": "tests/UC-QA-002-locked-out-user.spec.ts",
+  "pageObjects": ["pages/LoginPage.ts"],
+  "status": "pass",
+  "runs": [
+    {
+      "attempt": 1,
+      "result": "pass",
+      "runTime": "1.6s"
+    },
+    {
+      "attempt": 2,
+      "result": "pass",
+      "runTime": "0.9s"
+    },
+    {
+      "attempt": 3,
+      "result": "pass",
+      "runTime": "0.9s"
+    }
+  ],
+  "repairs": 1,
+  "duration": 6.2,
+  "summary": "Generated UC-QA-002-locked-out-user test using LoginPage POM to verify locked-out user rejection. Test enters locked_out_user credentials, verifies user stays on login page (no redirect), and confirms error message appears. Repair 1: fixed error message locator from testId 'error' to getByText pattern matching red error box. All 3 runs passed after repair. Ready for integration."
+}
