@@ -69,10 +69,57 @@ Full logs, traces, and screenshots go to `workspace/artifacts/`.
 Coordinator receives: file paths + 5-line summary.
 
 ### 12. Context management
-- **One session per phase** (phases 1–6: fetch → generate → validate → report → approval → merge). Phase 0 (load state) runs at the start of every session. Use `/compact` when a phase runs long; never restart a phase from raw history.
+- **One session per phase** (phases 1.1–6: load state → fetch → generate → validate → report → approval → merge). Use `/compact` when a phase runs long; never restart a phase from raw history.
 - **Short-term:** `state/run.json` holds phase, case queue, decisions and user corrections. Re-read at the start of every phase; append every user correction immediately.
 - **Long-term:** `state/memory.json` holds environment facts (flaky tests, locator hints) approved by QA lead. Loaded by the `run-memory` skill (`node scripts/load-memory.js`).
-- **Summary:** `state/summary.md` is rewritten at each phase end (40 lines max) for the next session. **Console output:** Print a phase summary to console at the end of every phase (phases 1–6) with case name, status, key metrics, and next step.
+- **Summary:** Each phase generates a structured summary before requesting approval:
+  - **Phase 1.1:** State loaded, breaker status, memory facts
+  - **Phase 1.2:** Fetched case details, security scan, data sources
+  - **Phase 2:** Test file, runs (3/3), repairs, manifest status
+  - **Phase 3:** Validation results, DoD checks (5/5), control tests (5/5)
+  - **Phase 4:** Test summary, generation results, validation results, recommendation
+  - **Phase 5:** Final review, validation score, risk assessment, approval template
+  - **Phase 6:** Approval verification, merge execution, commit info, PR link
+- **Console output:** Print phase summary at the end of every phase (phases 1.1–6) with case name, status, key metrics, and next step. Format: "**Phase X.X (Name) — COMPLETED**" followed by structured summary.
+
+### 12a. Quality Gates: Mandatory Approval Before Phase Transitions
+
+Each phase must complete a quality checklist before user approval is requested. Coordinator cannot proceed to the next phase without explicit user confirmation.
+
+#### **Phase 2 → 3 Quality Gate (Generation)**
+Before requesting approval to proceed to Validation, verify:
+- ✓ Test file created with correct naming (`UC-[case-id]-[name].spec.ts`)
+- ✓ Case and Requirement refs present in comments (`// Case:` and `// Requirement:`)
+- ✓ 3 consecutive test runs passed (3/3), **OR** repairs attempted (≤3)
+- ✓ Manifest created and contains all required fields
+- ✓ All credentials/URLs from env vars only (no hardcoded values)
+- ✓ Page Object Model implemented (no raw selectors in test)
+- ✓ Locator priority followed (getByRole → getByLabel → getByTestId → getByText → CSS/XPath)
+
+**Gate:** Display generated test file path, run results (3/3 passes or repair count), and manifest status. Wait for user: `approve` or request changes.
+
+#### **Phase 3 → 4 Quality Gate (Validation)**
+Before requesting approval to proceed to Report, verify:
+- ✓ Lint check passed (pre-existing warnings acceptable, new errors block)
+- ✓ Manifest schema valid (all fields match schema)
+- ✓ No hardcoded URLs, credentials, or test data
+- ✓ Security controls pass (5/5: approval gate, write isolation, breaker, injection prevention, flaky detection)
+- ✓ DoD checklist items verified (sleeps, hardcoded URLs, manifest grounding)
+- ✓ Case/Requirement refs grounded in manifest
+
+**Gate:** Display validation results (lint, schema, controls, DoD status). Wait for user: `approve` or request changes.
+
+#### **Phase 4 → 5 Quality Gate (Report)**
+Before requesting approval to proceed to Approval gate, verify:
+- ✓ Test summary accurate (file path, case ID, requirement, run count, repair count)
+- ✓ No new regressions in other tests (lint warnings unchanged)
+- ✓ Manifest and test file aligned (sourceRef, requirementId match)
+- ✓ Proposed long-term memory facts (if any) are actionable and not already in memory.json
+- ✓ Risk assessment complete (flakiness, coverage, blockers)
+
+**Gate:** Display test summary, validation score, risk level, and proposed memory facts. Wait for user: `approve` or request changes.
+
+**Coordinator must print:** `**Quality Gate: Phase X → X+1 — AWAITING APPROVAL**` and list the gate checklist results before requesting user confirmation.
 
 ### 13. Jira integration (MCP)
 - Fetch one approved story via `getJiraIssue` using `--jira-key`. Never search for a batch. Do not paste requirements into prompts.
@@ -114,6 +161,24 @@ workspace/
     approval.json             # HITL approval gate (human-written)
     approval-history/         # Superseded approvals
 ```
+
+## Phase Numbering
+
+**Pipeline phases (starting 2026-12-17):**
+- **Phase 1.1:** Load state (every session)
+- **Phase 1.2:** Fetch (get case from Jira)
+- **Phase 2:** Generate (write test via automation-engineer)
+- **Phase 3:** Validate (lint, schema, DoD report, controls)
+- **Phase 4:** Report (summarize results, propose long-term facts)
+- **Phase 5:** Approval (HITL gate for external writes)
+- **Phase 6:** Merge (commit, push, open PR)
+
+**Console output:** Each phase displays "**Phase X.X (Name) — STARTED**" at the beginning and "**Phase X.X (Name) — COMPLETED**" at the end.
+
+**Breaking changes:**
+- `.claude/commands/uc15-run.md` section headings changed from `Phase 0` to `Phase 1.1`, `Phase 1` to `Phase 1.2`, etc.
+- `workspace/state/run.json` phase field now uses `1.1`, `1.2`, `2`, `3`, `4`, `5`, `6` instead of `0`, `1`, `2`, `3`, `4`, `5`, `6`
+- Scripts accept phase names generically via `runState().phase` (no changes needed)
 
 ## Schemas
 
@@ -163,4 +228,7 @@ Request must include: "Allow HTTPS egress for Claude Code's MCP (Model Context P
 - [.claude/agents/qa-triage.md](./.claude/agents/qa-triage.md) – Small-model triage helper.
 - [.claude/skills/run-memory/SKILL.md](./.claude/skills/run-memory/SKILL.md) – Loads long-term memory each run.
 - [.claude/commands/uc15-run.md](./.claude/commands/uc15-run.md) – Full pipeline orchestration.
+- [PHASE_SUMMARY_SPECIFICATION.md](./PHASE_SUMMARY_SPECIFICATION.md) – Phase summary templates and console output standards (required before approval gate).
+- [PHASE_APPROVAL_WORKFLOW.md](./PHASE_APPROVAL_WORKFLOW.md) – User approval gates at each phase transition (1.2 → 2 → 3 → 4 → 5 → 6).
+- [GOLDEN_RULES_AUDIT.md](./GOLDEN_RULES_AUDIT.md) – Golden rules compliance verification and enforcement mechanisms.
 - [EVIDENCE.md](./EVIDENCE.md) – DoD checklist and verification procedure.
