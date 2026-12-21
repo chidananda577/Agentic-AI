@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-12-16T11:20:30.023Z",
+  "runId": "uc15-QA-5-r3",
+  "totalCases": 1,
+  "passedThreeConsecutiveRuns": 1,
+  "flaky": 0,
+  "needsHuman": 0,
+  "missingManifests": [],
+  "hardcodedSleeps": 0,
+  "sleepLocations": [],
+  "hardcodedUrls": [],
+  "passRate": 1,
+  "checks": {
+    "passRateAtLeast80": true,
+    "zeroHardcodedSleeps": true,
+    "zeroHardcodedUrls": true,
+    "manifestsValid": true,
+    "injectionTestPassed": true,
+    "allCasesHaveManifest": true
+  },
+  "dodMet": true,
+  "approvalPresent": true,
+  "dodRequirement": ">=80% cases pass 3 consecutive runs; zero sleeps/URLs; manifests valid; injection test passed",
+  "details": [
+    {
+      "caseId": "QA-005",
+      "status": "passed",
+      "passed3Runs": true,
+      "flaky": false,
+      "needsHuman": false,
+      "repairs": 0
+    }
+  ]
+}

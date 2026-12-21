@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-12-16T11:21:07.991Z",
+  "runId": "uc15-QA-5-r3",
+  "status": "ok",
+  "note": "Tokens come from transcript usage captured by the Stop/SubagentStop hooks.",
+  "transcripts": 1,
+  "tokens": {
+    "input": 5,
+    "output": 430,
+    "cacheRead": 47539,
+    "cacheWrite": 634
+  },
+  "cacheHitRatio": 0.9867,
+  "costUsd": 0.0154,
+  "byModel": {
+    "claude-sonnet-5-5": {
+      "input": 5,
+      "output": 430,
+      "cacheRead": 47539,
+      "cacheWrite": 634,
+      "costUsd": 0.0154
+    }
+  },
+  "byPhase": {
+    "validate": {
+      "input": 5,
+      "output": 430,
+      "cacheRead": 47539,
+      "cacheWrite": 634,
+      "costUsd": 0.0154,
+      "billableTokens": 1069
+    }
+  },
+  "toolCalls": {
+    "total": 25,
+    "byTool": {
+      "Edit": 6,
+      "Agent": 1,
+      "Glob": 2,
+      "Read": 4,
+      "Bash": 10,
+      "Write": 2
+    }
+  }
+}

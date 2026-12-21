@@ -1,0 +1,810 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "uc15-ui-automation"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "uc15.hooks"
+          },
+          "spans": [
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "ada9d0e819c29ad3",
+              "name": "uc15-pipeline uc15-QA-5-r3",
+              "kind": 1,
+              "startTimeUnixNano": "1797419892323000000",
+              "endTimeUnixNano": "1797420032158000000"
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "9f70762073343a63",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Edit",
+              "kind": 1,
+              "startTimeUnixNano": "1797419892323000000",
+              "endTimeUnixNano": "1797419892361000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "coordinator"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "3579dc478b1d3aa3",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Edit",
+              "kind": 1,
+              "startTimeUnixNano": "1797419894200000000",
+              "endTimeUnixNano": "1797419894226000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "coordinator"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "eaa9c91763eb00a8",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "kind": 1,
+              "startTimeUnixNano": "1797419899470000000",
+              "endTimeUnixNano": "1797419899470000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "coordinator"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "0bb9648e5384fba7",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "kind": 1,
+              "startTimeUnixNano": "1797419907857000000",
+              "endTimeUnixNano": "1797419907857000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "coordinator"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "4e166030441a2c6a",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Edit",
+              "kind": 1,
+              "startTimeUnixNano": "1797419932854000000",
+              "endTimeUnixNano": "1797419932883000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "coordinator"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "debe86dc6760dc3f",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Agent",
+              "kind": 1,
+              "startTimeUnixNano": "1797419938997000000",
+              "endTimeUnixNano": "1797419939003000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "coordinator"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "fbc79494c99f2bbc",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "kind": 1,
+              "startTimeUnixNano": "1797419939015000000",
+              "endTimeUnixNano": "1797419939015000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "automation-engineer"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "45545d433eb069ea",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Glob",
+              "kind": 1,
+              "startTimeUnixNano": "1797419940946000000",
+              "endTimeUnixNano": "1797419941012000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "automation-engineer"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "33285ab9dd7d53fa",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Glob",
+              "kind": 1,
+              "startTimeUnixNano": "1797419941399000000",
+              "endTimeUnixNano": "1797419941409000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "automation-engineer"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "7786965f55565fe8",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Read",
+              "kind": 1,
+              "startTimeUnixNano": "1797419943181000000",
+              "endTimeUnixNano": "1797419943185000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "automation-engineer"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "16ea2893a68a90e3",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Read",
+              "kind": 1,
+              "startTimeUnixNano": "1797419943788000000",
+              "endTimeUnixNano": "1797419943792000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "automation-engineer"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "945e9241d073284e",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Read",
+              "kind": 1,
+              "startTimeUnixNano": "1797419943980000000",
+              "endTimeUnixNano": "1797419943983000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "automation-engineer"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "6fc8cedacdac75e7",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Read",
+              "kind": 1,
+              "startTimeUnixNano": "1797419944252000000",
+              "endTimeUnixNano": "1797419944255000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "automation-engineer"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "ba721b63d404fa96",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "kind": 1,
+              "startTimeUnixNano": "1797419948374000000",
+              "endTimeUnixNano": "1797419948374000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "coordinator"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "93773d73c45f8f2d",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "kind": 1,
+              "startTimeUnixNano": "1797419950706000000",
+              "endTimeUnixNano": "1797419950706000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "coordinator"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "0b7ca767ce263653",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Bash",
+              "kind": 1,
+              "startTimeUnixNano": "1797419950753000000",
+              "endTimeUnixNano": "1797419952956000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "automation-engineer"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "47566d5e7c2fb718",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Bash",
+              "kind": 1,
+              "startTimeUnixNano": "1797419957896000000",
+              "endTimeUnixNano": "1797419964532000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "automation-engineer"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "92dd686d298c5600",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Bash",
+              "kind": 1,
+              "startTimeUnixNano": "1797419970134000000",
+              "endTimeUnixNano": "1797419987405000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "automation-engineer"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "cb3f7837a4bb11eb",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Write",
+              "kind": 1,
+              "startTimeUnixNano": "1797419997488000000",
+              "endTimeUnixNano": "1797419997518000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "automation-engineer"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "13483ba1c538bd94",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Bash",
+              "kind": 1,
+              "startTimeUnixNano": "1797420002328000000",
+              "endTimeUnixNano": "1797420002676000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "automation-engineer"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "7a458098c6d787c5",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "kind": 1,
+              "startTimeUnixNano": "1797420005591000000",
+              "endTimeUnixNano": "1797420005591000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "automation-engineer"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "b2fc92e617b7a2bf",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Edit",
+              "kind": 1,
+              "startTimeUnixNano": "1797420015810000000",
+              "endTimeUnixNano": "1797420015845000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "coordinator"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "d400e836419a6c0e",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Edit",
+              "kind": 1,
+              "startTimeUnixNano": "1797420019620000000",
+              "endTimeUnixNano": "1797420019642000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "coordinator"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "a3b3d19745c85a9e",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Bash",
+              "kind": 1,
+              "startTimeUnixNano": "1797420023444000000",
+              "endTimeUnixNano": "1797420023775000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "coordinator"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "80aba9c8de1dd556",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Bash",
+              "kind": 1,
+              "startTimeUnixNano": "1797420025013000000",
+              "endTimeUnixNano": "1797420027817000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "coordinator"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "failed"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "7fe8eac4d97be267",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Bash",
+              "kind": 1,
+              "startTimeUnixNano": "1797420029920000000",
+              "endTimeUnixNano": "1797420030181000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "coordinator"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "72c71ae536bf0a707225871b322a41bf",
+              "spanId": "85db07661404941a",
+              "parentSpanId": "ada9d0e819c29ad3",
+              "name": "Bash",
+              "kind": 1,
+              "startTimeUnixNano": "1797420031908000000",
+              "endTimeUnixNano": "1797420032158000000",
+              "attributes": [
+                {
+                  "key": "agent.name",
+                  "value": {
+                    "stringValue": "coordinator"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "5b9687da-6637-4cf3-88a1-733198e4cb97"
+                  }
+                },
+                {
+                  "key": "status",
+                  "value": {
+                    "stringValue": "ok"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "caseId": "QA-001",
+  "requirementId": "REQ-AUTH-001",
+  "sourceRef": "Jira QA-1",
+  "pageObject": "pages/LoginPage.ts",
+  "testFile": "tests/QA-001-valid-login.spec.ts",
+  "status": "passed",
+  "attempts": 1,
+  "repairs": 0,
+  "runResults": [
+    {"runNumber": 1, "passed": true},
+    {"runNumber": 2, "passed": true},
+    {"runNumber": 3, "passed": true}
+  ]
+}

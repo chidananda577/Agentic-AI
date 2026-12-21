@@ -1,0 +1,10 @@
+{
+  "approvedBy": "User",
+  "what": "QA-004 checkout test merge to main",
+  "when": "2026-12-21T08:37:19.824Z",
+  "actions": [
+    "git-push",
+    "pr-create"
+  ],
+  "approvalMaxAgeHours": 24
+}

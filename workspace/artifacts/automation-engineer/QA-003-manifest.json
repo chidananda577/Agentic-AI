@@ -1,0 +1,11 @@
+{
+  "caseId": "QA-003",
+  "requirementId": "REQ-AUTH-001",
+  "sourceRef": "Jira QA-4",
+  "pageObject": "pages/LoginPage.ts",
+  "testFile": "tests/QA-003-invalid-password.spec.ts",
+  "status": "needs-human",
+  "attempts": 1,
+  "repairs": 0,
+  "runResults": []
+}
