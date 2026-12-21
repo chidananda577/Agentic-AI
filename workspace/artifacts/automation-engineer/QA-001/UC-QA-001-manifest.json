@@ -1,0 +1,33 @@
+{
+  "caseId": "QA-001",
+  "jiraKey": "QA-1",
+  "requirementId": "REQ-AUTH-001",
+  "testFile": "tests/UC-QA-001-valid-login.spec.ts",
+  "pageObjects": [
+    "pages/LoginPage.ts"
+  ],
+  "status": "pass",
+  "runs": [
+    {
+      "attempt": 1,
+      "result": "pass",
+      "error": null,
+      "timestamp": "2026-12-21T10:57:10Z"
+    },
+    {
+      "attempt": 2,
+      "result": "pass",
+      "error": null,
+      "timestamp": "2026-12-21T10:57:20Z"
+    },
+    {
+      "attempt": 3,
+      "result": "pass",
+      "error": null,
+      "timestamp": "2026-12-21T10:57:30Z"
+    }
+  ],
+  "repairs": 1,
+  "duration": 5.7,
+  "summary": "UC-QA-001 test for successful login with standard_user. Test navigates to BASE_URL, enters credentials from env vars, verifies redirect to /inventory.html, checks for 'Products' title visibility and product list using class-based selectors (span.title, .inventory_list, .inventory_item). After repair #1 (replaced testId with class selectors for saucedemo.com compatibility), all 3 consecutive runs pass. Repair budget: 2 remaining."
+}

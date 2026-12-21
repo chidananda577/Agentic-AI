@@ -15,7 +15,8 @@ export class LoginPage {
   }
 
   async goto() {
-    await this.page.goto('/');
+    await this.page.goto(`${process.env.BASE_URL}`);
+    await this.page.waitForLoadState('domcontentloaded');
   }
 
   async login(user: string, pass: string) {

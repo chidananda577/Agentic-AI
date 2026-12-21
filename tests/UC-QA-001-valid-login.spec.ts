@@ -21,13 +21,15 @@ test('UC-QA-001-valid-login', async ({ page }) => {
 
   // Expected: Wait for navigation and verify redirection to /inventory.html
   await page.waitForLoadState('domcontentloaded');
-  expect(page.url()).toContain('/inventory.html');
+  await expect(page).toHaveURL(/inventory\.html/);
 
-  // Expected: Product items are displayed (at least one visible)
-  const productItems = page.getByRole('button', { name: /View details for/ });
-  await expect(productItems.first()).toBeVisible();
+  // Expected: "Products" title is visible
+  const pageTitle = page.locator('span.title');
+  await expect(pageTitle).toHaveText('Products');
 
-  // Expected: Page contains "Swag Labs" title (indicating Products page)
-  const pageTitle = page.getByText('Swag Labs');
-  await expect(pageTitle).toBeVisible();
+  // Expected: Product list is displayed (at least one product visible)
+  const productList = page.locator('.inventory_list');
+  await expect(productList).toBeVisible();
+  const productItem = productList.locator('.inventory_item').first();
+  await expect(productItem).toBeVisible();
 });
