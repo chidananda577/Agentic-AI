@@ -1,59 +1,70 @@
 {
-  "runId": "uc15-QA-1-r84",
+  "runId": "uc15-QA-8-r99",
   "phase": "6",
   "decisions": [
     {
-      "when": "2026-12-21T11:31:53.008Z",
-      "decision": "Phase 1.1: State loaded, memory not found (first run), breaker ok",
+      "when": "2026-12-21T11:42:16.809Z",
+      "decision": "Phase 1.1: State loaded, breaker ok",
       "by": "coordinator"
     },
     {
-      "when": "2026-12-21T11:31:53.008Z",
-      "decision": "New run uc15-QA-1-r84 started for --jira-key QA-1; previous cases, results and approval cleared, decisions and corrections retained.",
+      "when": "2026-12-21T11:42:16.810Z",
+      "decision": "New run uc15-QA-8-r99 started for --jira-key QA-8; previous cases, results and approval cleared.",
       "by": "coordinator"
     },
     {
-      "when": "2026-12-21T11:32:37.870Z",
-      "decision": "User approved case QA-001 (Jira QA-1) for generate (run uc15-QA-1-r84). Fetched and scanned clean this session, so no re-fetch. Invoking automation-engineer.",
+      "when": "2026-12-21T11:42:33.830Z",
+      "decision": "User approved case QA-007 (Jira QA-8) for generate (run uc15-QA-8-r99). Fetched and scanned clean this session. Invoking automation-engineer.",
       "by": "User"
     },
     {
-      "when": "2026-12-21T11:35:30.493Z",
-      "decision": "Phase 3 (validate) complete: Manifests valid (QA-001 schema passes). Controls: 5/5 (approval, isolation, breaker, injection, flaky detection). Lint: 4 errors in scripts (unused vars—pre-existing), 11 warnings in tests (env-var guards—expected). DoD checks: 3/3 runs ✓, no sleeps ✓, no URLs ✓, manifests valid ✓, controls pass ✓. Proceeding to Phase 4 (report).",
+      "when": "2026-12-21T11:52:29.882Z",
+      "decision": "Phase 2: ENV fix applied (TEST_PRODUCT_3 and TEST_FIRST_NAME separated). Playwright config updated to use dotenv with override flag. Test UC-QA-007-add-multiple-products now passes 3/3 consecutive runs. 1 repair applied during generation (CartPage locator fix). Manifest updated. Ready for Phase 3 (validate).",
       "by": "coordinator"
     },
     {
-      "when": "2026-12-21T11:35:55.640Z",
-      "decision": "Phase 4 (report) complete: QA-001 validation summary finalized. Test passes 3/3, 1 repair applied (data-test locator fix). Cost: $0.0167 (agent tokens). Requesting Phase 5 (approval) before proceeding to merge.",
+      "when": "2026-12-21T11:53:01.884Z",
+      "decision": "Phase 3 (validate) complete: Manifests valid (QA-007 schema passes). Controls: 5/5. Lint: 0 errors. DoD checks: 3/3 runs ✓, no sleeps ✓, no URLs ✓, manifests valid ✓, controls pass ✓. Proceeding to Phase 4 (report).",
       "by": "coordinator"
     },
     {
-      "when": "2026-12-21T11:36:18.350Z",
-      "decision": "Phase 5 (approval): User approved QA-001 for merge. Approval file created with fresh timestamp, actions: git-stage, git-commit, git-push, pr-create. Proceeding to Phase 6 (merge).",
+      "when": "2026-12-21T11:53:18.397Z",
+      "decision": "Phase 4 (report) complete: QA-007 validation summary finalized. Test passes 3/3, 1 repair applied (CartPage locator fix), plus environment fix (dotenv override in playwright.config.ts). Ready for Phase 5 (approval).",
+      "by": "coordinator"
+    },
+    {
+      "when": "2026-12-21T11:53:44.966Z",
+      "decision": "Phase 5 (approval): User approved QA-007 for merge. Approval file created with fresh timestamp, actions: git-stage, git-commit, git-push, pr-create. Proceeding to Phase 6 (merge).",
       "by": "User"
     }
   ],
   "corrections": [],
   "cases": [
     {
-      "caseId": "QA-001",
-      "jiraKey": "QA-1",
+      "caseId": "QA-007",
+      "jiraKey": "QA-8",
       "status": "pending",
-      "title": "QA-001: Successful login with a valid standard user",
-      "preconditions": "The browser is open and the user is logged out.",
+      "title": "QA-007: Add multiple products to the cart",
+      "preconditions": "The user is logged in as standard_user and the cart is empty.",
       "steps": [
-        "Open env:BASE_URL",
-        "Enter standard_user in the Username field.",
-        "Enter secret_sauce in the Password field.",
-        "Click the Login button."
+        "Log in as standard_user with secret_sauce",
+        "Add \"Sauce Labs Backpack\" to the cart",
+        "Add \"Sauce Labs Bike Light\" to the cart",
+        "Add \"Sauce Labs Bolt T-Shirt\" to the cart",
+        "Verify that the cart badge displays 3",
+        "Click the cart icon",
+        "Verify that all three selected products are displayed in the cart",
+        "Refresh the cart page and verify the products remain in the cart"
       ],
-      "expected": "The user is redirected to the Products page (URL contains /inventory.html), the \"Products\" title is visible, and the product list is displayed.",
-      "requirementId": "REQ-AUTH-001",
-      "sourceRef": "Jira QA-1",
+      "expected": "All three selected products are successfully added to the cart. The cart badge displays 3, and each product appears with the correct name, price, and quantity. All products remain in the cart after refreshing the page.",
+      "requirementId": "REQ-CART-002",
+      "sourceRef": "Jira QA-8",
       "data": {
         "username": "standard_user",
         "password": "secret_sauce",
-        "baseUrl": "env:BASE_URL"
+        "product1": "env:TEST_PRODUCT_1",
+        "product2": "env:TEST_PRODUCT_2",
+        "product3": "env:TEST_PRODUCT_3"
       }
     }
   ],

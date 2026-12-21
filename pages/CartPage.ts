@@ -6,10 +6,11 @@ export class CartPage {
   readonly cartBadge: Locator;
 
   constructor(private readonly page: Page) {
-    this.cartBadge = page.getByTestId('shopping-cart-badge');
-    // Cart title is a span with data-test="title" and no heading role
-    this.title = page.getByTestId('title');
-    this.cartItems = page.getByTestId('inventory-item');
+    // CSS fallback: app uses data-test (not data-testid), so getByTestId finds nothing.
+    // Cart title is a span with data-test="title" and no heading role.
+    this.cartBadge = page.locator('[data-test="shopping-cart-badge"]');
+    this.title = page.locator('[data-test="title"]');
+    this.cartItems = page.locator('[data-test="inventory-item"]');
   }
 
   cartItem(productName: string): Locator {
@@ -29,15 +30,16 @@ export class CartPage {
     await this.page.waitForLoadState('domcontentloaded');
   }
 
+  // CSS fallback: data-test attributes (see constructor note)
   itemName(productName: string): Locator {
-    return this.cartItem(productName).getByTestId('inventory-item-name');
+    return this.cartItem(productName).locator('[data-test="inventory-item-name"]');
   }
 
   itemPrice(productName: string): Locator {
-    return this.cartItem(productName).getByTestId('inventory-item-price');
+    return this.cartItem(productName).locator('[data-test="inventory-item-price"]');
   }
 
   itemQuantity(productName: string): Locator {
-    return this.cartItem(productName).getByTestId('item-quantity');
+    return this.cartItem(productName).locator('[data-test="item-quantity"]');
   }
 }

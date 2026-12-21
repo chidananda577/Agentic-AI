@@ -1,5 +1,5 @@
 // Case: Jira QA-8
-// Requirement: REQ-CART-003
+// Requirement: REQ-CART-002
 import { test, expect } from '@playwright/test';
 import { LoginPage } from '../pages/LoginPage';
 import { ProductsPage } from '../pages/ProductsPage';
@@ -22,6 +22,8 @@ test('UC-QA-007-add-multiple-products', async ({ page }) => {
   // Steps 1-4
   await login.goto();
   await login.login(process.env.TEST_USER!, process.env.TEST_PASSWORD!);
+  await page.waitForLoadState('domcontentloaded');
+  await products.productList.waitFor({ state: 'visible' });
   const prices: string[] = [];
   for (const name of productNames) {
     prices.push(await products.getPrice(name));
